@@ -1,0 +1,17 @@
+{
+  "info": {
+    "name": "STEAM Project",
+    "description": "API requests for the STEAM Project. Uses {{baseUrl}} and {{apiKey}} from the selected Postman environment; no secrets are stored in this file.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health check (example)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "x-api-key", "value": "{{apiKey}}", "type": "text" }],
+        "url": { "raw": "{{baseUrl}}/health", "host": ["{{baseUrl}}"], "path": ["health"] }
+      }
+    }
+  ]
+}

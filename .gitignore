@@ -1,0 +1,36 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+postman/*.local.postman_environment.json
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+
+# Data, models and outputs (keep only small samples in data/sample/)
+data/*
+!data/README.md
+!data/sample/
+*.ckpt
+*.pt
+*.h5
+*.safetensors
+outputs/
+build/
+dist/
+
+# OS / editor
+.DS_Store
+.vscode/*.local.json
