@@ -1,12 +1,53 @@
-app_id,name,group,release_date
-730,Counter-Strike2,established,2012-08-21
-4435490,Call of Duty: Modern Warfare 4,recent,2026-10-26
-2963950,Persona 4 Revival,upcoming,2027-02-18
-4824610,ResidentEvilVeronica,upcoming,
-4115450,PhantomBladeZero,upcoming,2026-10-29
-5195600,QuestAway,upcoming,2026-10-31
-570,Dota 2,established,2013-07-09
-1091500,Cyberpunk2077,established,2020-12-10
-230410,Warframe,established,2013-03-25
-3905010
-
+app_id,name,group,release_date,mode
+105600,Terraria,established,2011-05-16,offline
+730,Counter-Strike 2,established,2012-08-21,online
+230410,Warframe,established,2013-03-25,online
+570,Dota 2,established,2013-07-09,online
+271590,Grand Theft Auto V,established,2015-04-14,online
+359550,Tom Clancy's Rainbow Six Siege,established,2015-12-01,online
+413150,Stardew Valley,established,2016-02-26,offline
+381210,Dead by Daylight,established,2016-06-14,online
+578080,PUBG: Battlegrounds,established,2017-12-21,online
+252490,Rust,established,2018-02-08,online
+1085660,Destiny 2,established,2019-10-01,online
+1172470,Apex Legends,established,2020-11-04,online
+1091500,Cyberpunk 2077,established,2020-12-10,offline
+1245620,Elden Ring,established,2022-02-25,offline
+1086940,Baldur's Gate 3,established,2023-08-03,offline
+2288340,ACE COMBAT 8: WINGS OF THEVE,recent,2026-10-02,offline
+3393110,AION 2,recent,2026-10-05,online
+3010850,Gears of War: E-Day,recent,2026-10-06,offline
+4078430,STAR WARS: Galactic Racer,recent,2026-10-06,offline
+1551980,Clive Barker's Hellraiser: Revival,recent,2026-10-08,offline
+3883570,Invokyr,recent,2026-10-08,online
+3090810,Truckful,recent,2026-10-09,offline
+3949630,Valor Mortis,recent,2026-10-13,offline
+3219030,Planet Zoo 2,recent,2026-10-13,offline
+3846830,Total War: SHOGUN 2 - Complete Edition,recent,2026-10-13,offline
+2929250,over the hill,recent,2026-10-14,online
+4231820,Castlevania: Belmont's Curse,recent,2026-10-15,offline
+3259780,FINAL FANTASY RESONANCE,recent,2026-10-22,offline
+4435490,Call of Duty: Modern Warfare 4,recent,2026-10-23,online
+4115450,Phantom Blade Zero,recent,2026-10-29,offline
+5195600,QuestAway,recent,2026-10-31,offline
+4213320,Wheel Make It,recent,2026-11-01,online
+4251460,Godzilla: Destroy All Monsters Melee Remastered,recent,2026-11-03,online
+2320980,Loftia,recent,2026-11-03,online
+3296060,Escape Academy 2: Back 2 School,recent,2026-11-05,offline
+4576490,Casualties: Unknown,recent,2026-11-09,offline
+3669620,Warhammer Survivors,recent,2026-11-10,offline
+3499790,Ashes of the Singularity II,recent,2026-11-10,online
+4530370,Football Manager 27,recent,2026-11-10,offline
+2295170,Emberville,upcoming,2027-01-07,offline
+4260840,STRANGER THAN HEAVEN,upcoming,2027-01-15,offline
+4814120,ANANTA,upcoming,2027-01-15,online
+2702430,Usual June,upcoming,2027-01-20,offline
+1846700,Witchbrook,upcoming,2027-01-28,offline
+3710600,Warhammer 40000: Dark Heresy,upcoming,2027-01-28,offline
+3749580,He-Man and the Masters of the Universe: Dragon Pearl of Destruction,upcoming,2027-02-04,offline
+2590240,METRO 2039,upcoming,2027-02-04,offline
+2849490,Outward 2,upcoming,2027-02-08,offline
+3558670,Tomb Raider: Legacy of Atlantis,upcoming,2027-02-12,offline
+2963950,Persona 4 Revival,upcoming,2027-02-18,offline
+2769570,Fable,upcoming,2027-02-23,offline
+2141130,Road Kings,upcoming,2027-03-11,offline
