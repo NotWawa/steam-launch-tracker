@@ -1,7 +1,7 @@
 """Hourly Steam player-count collector.
 
-Boilerplate: fetching, UTC stamping and file-appending are done.
-What to do with each outcome (handle_result) is yours to write.
+Fetches every game in config/games.csv, stamps each pull in UTC, logs every attempt,
+and records player counts for successful pulls. Rules live in handle_result().
 """
 import csv
 import time
@@ -78,21 +78,21 @@ def pull(app_id: str) -> dict:
 
 
 def handle_result(result: dict) -> None:
-    """YOUR LOGIC GOES HERE.
+    """Decide what each outcome does. Every attempt is logged to pull_log.csv, so each
+    hour for each game can be reconstructed later (404 vs Steam down vs run never happened).
 
     `result` has: fetched_at_utc, app_id, http_status, steam_result, player_count, error.
-
-    Already done for you: every attempt goes into pull_log.csv, so each hour for
-    each game can be reconstructed later (404 vs Steam down vs run never happened).
     """
     append_row(PULL_LOG_CSV, PULL_LOG_FIELDS, result)
 
-    # TODO: decide per outcome what happens next, e.g.
-    #   200 + steam_result == 1  -> write to PLAYER_COUNTS_CSV (0 players stays 0)
-    #   404                      -> no row in player_counts (no data is not zero)
-    #   502 / 503                -> Steam-side outage: log only
-    #   anything else            -> 429, timeouts, connection errors, invalid_json?
-    # TODO: how should a game's first 404 -> 200 flip be recorded (release detection)?
+    # Phase 0 rule set (revisit and refine in Phase 1):
+    #   200 + steam_result == 1 -> measurement: write to player_counts (0 stays 0)
+    #   404 (steam_result 42)   -> no data, NOT zero: log only. A later 404 -> 200
+    #                              flip in pull_log.csv marks the game's release.
+    #   502 / 503               -> Steam-side outage: log only
+    #   anything else           -> 429, timeouts, invalid_json, ...: log only
+    if result["http_status"] == 200 and result["steam_result"] == 1:
+        append_row(PLAYER_COUNTS_CSV, PLAYER_COUNT_FIELDS, result)
 
 
 def main() -> None:
